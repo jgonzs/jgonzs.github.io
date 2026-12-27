@@ -24,7 +24,7 @@ website:
       - text: Projects
         menu:
           - href: projects.qmd
-            text: Class Projects
+            text: Engineering Projects
           - href: e155.qmd
             text: Microprocessors Projects
           - href: personal.qmd

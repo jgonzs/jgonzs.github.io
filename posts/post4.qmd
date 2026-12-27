@@ -1,10 +1,9 @@
 ---
 title: "Dana Point Harbor Deployment"
-description: "Deploying our E80 Robot at Dana Point!"
+description: "Deploying our AUV Robot at Dana Point!"
 author: ""
 date: "4/25/26"
 categories:
-  - E80
   - Robot
   - Team Project
 draft: false

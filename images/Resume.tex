@@ -16,7 +16,7 @@
 \usepackage{fancyhdr}
 \usepackage[english]{babel}
 \usepackage{tabularx}
-\input{glyphtounicode}
+\ifdefined\pdfgentounicode\input{glyphtounicode}\fi
 \pagestyle{fancy}
 \fancyhf{}
 \fancyfoot{}
@@ -34,7 +34,7 @@
 \titleformat{\section}{
   \vspace{-4pt}\scshape\raggedright\large
 }{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
-\pdfgentounicode=1
+\ifdefined\pdfgentounicode\pdfgentounicode=1\fi
 \newcommand{\resumeItem}[1]{
   \item\small{
     {#1 \vspace{-2pt}}
@@ -54,9 +54,9 @@
     \end{tabular*}\vspace{-7pt}
 }
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, topsep=3pt, itemsep=2pt, parsep=1pt]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[topsep=5pt, itemsep=0pt, parsep=1pt]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
 
 \begin{document}
@@ -78,10 +78,16 @@
 \section{Experience}
 \resumeSubHeadingListStart
 \resumeSubheading
-{HV Electrical Engineering Intern (Incoming)}{Spring 2027}
+{Firmware Engineering Intern (Incoming)}{Summer 2027}
+{MiniMed}{}
+\resumeItemListStart
+\resumeItem{Will work on embedded firmware for insulin pumps}
+\resumeItemListEnd
+\resumeSubheading
+{HV Electrical Engineering Intern}{Spring 2027}
 {Harbinger Motors}{Garden Grove, CA}
 \resumeItemListStart
-\resumeItem{Will size, bring up, and validate power electronics (inverters, on-board chargers, DC-DC converters) for commercial electric trucks, using LTspice/PLECS simulation and worst-case circuit analysis}
+\resumeItem{Sizing, bringing up, and validating power electronics (inverters, on-board chargers, DC-DC converters) for commercial electric trucks, using LTspice/PLECS simulation and worst-case circuit analysis}
 \resumeItemListEnd
 \resumeSubheading
 {Electrical Engineer, Sponsored Engineering Project}{Aug. 2026 -- Present}
@@ -115,14 +121,14 @@
 \resumeItem{Led a team building a 36V electric vehicle that holds a steady 15 mph by designing its power distribution and protection system (motor controllers, relays, fuses, breakers)}
 \resumeItemListEnd
 \resumeProjectHeading
-{\textbf{IR Laser Tag System} $|$ \emph{FPGA Design, Embedded Firmware, IR Communication}}{Oct. 2026 -- Present}
+{\textbf{Cowboy Duel: IR Laser Tag} $|$ \emph{FPGA Design, Embedded Firmware, IR Communication}}{Oct. 2026 -- Dec. 2026}
 \resumeItemListStart
-\resumeItem{Building a two-player IR laser tag system on a Lattice iCE40 FPGA and STM32, with FPGA logic that encodes 38 kHz IR packets and decodes hits into SPI interrupts to the MCU}
+\resumeItem{Built a two-player IR quick-draw laser tag game on a Lattice iCE40 FPGA and STM32, with FPGA logic that encodes and decodes 38 kHz IR packets and interrupts the MCU on each valid hit}
 \resumeItemListEnd
 \resumeProjectHeading
 {\textbf{Autonomous Underwater Vehicle} $|$ \emph{Signal Conditioning, Embedded Firmware, Controls}}{Jan. 2026 -- May 2026}
 \resumeItemListStart
-\resumeItem{Programmed Teensy 4.0 firmware for GPS surface navigation, pressure-based P-control dives, and 7.1 kHz burst ADC sampling with SD logging; team won 1st place at the course showcase}
+\resumeItem{Programmed Teensy 4.0 firmware for GPS surface navigation, pressure-based P-control dives, and 7.1 kHz burst ADC sampling with SD logging; received the J. R. Phillips Award for outstanding experimental technique}
 \resumeItemListEnd
 \resumeProjectHeading
 {\textbf{NFC Business Card PCB} $|$ \emph{Antenna Design, Impedance Matching, VNA, PCB Design}}{Jul. 2026 -- Aug. 2026}
@@ -133,10 +139,10 @@
 \section{Technical Skills}
 \begin{itemize}[leftmargin=0.15in, label={}]
 \small{\item{
-\textbf{Hardware}{: Schematic Capture, PCB Layout \& Bring-Up, Power Distribution, nRF5340, STM32, ESP32} \\[3pt]
-\textbf{Firmware \& Embedded}{: Zephyr RTOS, I2C, SPI, UART, CAN, Bluetooth, ADC, PWM, IoT} \\[3pt]
-\textbf{Engineering Software}{: Altium, KiCad, LTspice, Lattice Radiant, Questa, Quartus, LabVIEW, Fusion CAD} \\[3pt]
-\textbf{Languages \& Tools}{: Python, C, C++, MATLAB, Verilog, SystemVerilog, VHDL, Git, CMake, Jupyter} \\[3pt]
+\textbf{Hardware}{: Schematic Capture, PCB Layout \& Bring-Up, Power Distribution, nRF5340, STM32, ESP32} \\[1pt]
+\textbf{Firmware \& Embedded}{: Zephyr RTOS, I2C, SPI, UART, CAN, Bluetooth, ADC, PWM, IoT} \\[1pt]
+\textbf{Engineering Software}{: Altium, KiCad, LTspice, Lattice Radiant, Questa, Quartus, LabVIEW, Fusion CAD} \\[1pt]
+\textbf{Languages \& Tools}{: Python, C, C++, MATLAB, Verilog, SystemVerilog, VHDL, Git, CMake, Jupyter} \\[1pt]
 \textbf{Lab Instrumentation}{: Oscilloscope, Multimeter, Function Generator, Power Supply, VNA, Data Acquisition}
 }}
 \end{itemize}

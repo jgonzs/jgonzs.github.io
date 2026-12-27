@@ -1,12 +1,10 @@
 ---
-title: "Class Projects"
+title: "Engineering Projects"
 toc: false
 format: html
 ---
 
-## Electric Vehicle Design Lab (E49C)
-
-### EV Design Team Project
+## EV Design Team Project
 
 ```{=html}
 <script>
@@ -72,9 +70,7 @@ format: html
 </div>
 ```
 
-## Experimental Engineering (E80)
-
-### AUV Ocean Floor SONAR Mapping
+## AUV Ocean Floor SONAR Mapping
 
 ```{=html}
 <script>
@@ -93,12 +89,12 @@ format: html
 
 <div style="display: flex; flex-direction: row; flex-wrap: wrap; gap: 20px; margin-bottom: 1em;">
   <div style="flex: 2; width: 300px;">
-    <img src="images/e80/e80a.jpeg" alt="E80 AUV" style="width:100%; border-radius: 15px;">
+    <img src="images/e80/e80a.jpeg" alt="AUV" style="width:100%; border-radius: 15px;">
   </div>
   <div style="flex: 2; min-width: 300px;">
     <p class="justify-text">
       <strong>Overview:</strong><br>
-      Designed and built an AUV to topographically map the floor of Dana Point Harbor using SONAR time-of-flight measurements. Programmed Teensy 4.0 firmware for GPS surface navigation, pressure-based P-control dives, and 7.1&nbsp;kHz burst ADC sampling with SD logging. Personally designed analog circuits for temperature, pressure, and SONAR signal processing, all from scratch, on a custom motor driver motherboard. Our team won 1st place at the course showcase.
+      Designed and built an AUV to topographically map the floor of Dana Point Harbor using SONAR time-of-flight measurements. Programmed Teensy 4.0 firmware for GPS surface navigation, pressure-based P-control dives, and 7.1&nbsp;kHz burst ADC sampling with SD logging. Personally designed analog circuits for temperature, pressure, and SONAR signal processing, all from scratch, on a custom motor driver motherboard. I received the <strong>J. R. Phillips Award</strong>, given to the sophomore who best demonstrated outstanding experimental technique and engineering judgment.
     </p>
     <p><strong>Skills:</strong><br>Arduino, MATLAB, SONAR, Embedded Systems, PCB Assembly, Op-Amp Circuit Design, Sensor Calibration</p>
     <div style="display: flex; gap: 10px; flex-wrap: wrap;">
@@ -138,7 +134,7 @@ format: html
       <div style="padding: 5px; font-size: 0.8rem;">
         - Successfully mapped the ocean floor depth along the AUV's path, with results consistent with nautical chart ground truth data for Dana Point Harbor.<br><br>
         - Also measured water temperature at depth and confirmed a temperature decrease with depth during dives.<br><br>
-        - Presented findings at the end-of-semester showcase — our team took first place!
+        - Presented findings at the end-of-semester showcase.
       </div>
     </div>
   </div>
@@ -146,9 +142,7 @@ format: html
 ```
 
 
-## Digital Electronics / Computer Architecture (E85)
-
-### Digital Level
+## Digital Level
 
 ```{=html}
 <script>
@@ -212,7 +206,7 @@ format: html
 </div>
 ```
 
-### Multicycle Processor
+## Multicycle Processor
 
 ```{=html}
 <script>
@@ -278,9 +272,7 @@ format: html
 
 ---
 
-## Systems Engineering (E79)
-
-### Submersible Robot with Kp Control
+## Submersible Robot with Kp Control
 
 ```{=html}
 <script>
@@ -299,7 +291,7 @@ format: html
 
 <div style="display: flex; flex-direction: row; flex-wrap: wrap; gap: 20px; margin-bottom: 1em;">
   <div style="flex: 2; width: 300px;">
-    <img src="images/E79robot.jpg" alt="E79 Robot" style="width:100%; border-radius: 15px;">
+    <img src="images/E79robot.jpg" alt="Submersible Robot" style="width:100%; border-radius: 15px;">
   </div>
   <div style="flex: 2; min-width: 300px;">
     <p class="justify-text">
@@ -346,9 +338,7 @@ format: html
 
 ---
 
-## Engineering Design & Manufacturing (E4)
-
-### Digital Logic Demonstration Board
+## Digital Logic Demonstration Board
 
 ```{=html}
 <script>
@@ -374,7 +364,7 @@ format: html
       <strong>Overview:</strong><br>
       Designed and assembled a logic-gate demonstration board using 74HC Series integrated circuits, a 555 timer, and a potentiometer-based clock input.
       Engineered intuitive controls with input switches, banana cables, and LEDs to clearly display output states.
-      Delivered a durable teaching tool now used by Professor Stone for the Digital Logic and Computer Architecture course.
+      Delivered a durable teaching tool now used by Professor Stone to teach digital logic.
     </p>
     <p><strong>Skills:</strong><br>Digital Logic, PCB Design, 74HC ICs, 555 Timer, Soldering</p>
     <button id="toggleButtonBoard" onclick="toggleBoard()" style="border-radius: 6px; padding: 8px 14px; background-color: #f5f5f5; border: 1px solid #aaa; cursor: pointer;">
@@ -405,7 +395,7 @@ format: html
       <strong>Result</strong>
       <img src="https://placehold.co/400x300?text=Board+Result" alt="Board Result" style="width:100%; border-radius: 15px;">
       <div style="padding: 5px; font-size: 0.8rem;">
-        - Delivered a durable teaching tool now actively used by Professor Stone in E85 lectures.<br><br>
+        - Delivered a durable teaching tool now actively used by Professor Stone in lectures.<br><br>
         - Reinforced understanding of combinational logic design and hands-on fabrication.
       </div>
     </div>
@@ -413,7 +403,7 @@ format: html
 </div>
 ```
 
-### E4 Machinist Hammer
+## Machinist Hammer
 
 ```{=html}
 <script>
@@ -432,7 +422,7 @@ format: html
 
 <div style="display: flex; flex-direction: row; flex-wrap: wrap; gap: 20px; margin-bottom: 1em;">
   <div style="flex: 2; width: 300px;">
-    <img src="images/hammer.jpg" alt="E4 Hammer" style="width:100%; border-radius: 15px;">
+    <img src="images/hammer.jpg" alt="Machinist Hammer" style="width:100%; border-radius: 15px;">
   </div>
   <div style="flex: 2; min-width: 300px;">
     <p class="justify-text">

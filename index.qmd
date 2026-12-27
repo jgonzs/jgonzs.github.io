@@ -12,10 +12,25 @@ image: images/Joaquin.jpeg
     <span class="eyebrow"><a href="https://www.hmc.edu/" target="_blank">Harvey Mudd College</a> / B.S. Electrical &amp; Computer Engineering / 2028</span>
     <h1 class="hero-name">Joaquin Gonzalez-Salgado</h1>
     <div class="chip-row">
-      <span class="chip">Analog Design</span>
-      <span class="chip">PCB Layout &amp; Bring-Up</span>
-      <span class="chip">RF Circuits</span>
-      <span class="chip">FPGA / MCU</span>
+      <span class="chip">Analog &amp; Mixed-Signal Design</span>
+      <span class="chip">PCB Design &amp; Bring-Up</span>
+      <span class="chip">Embedded Systems &amp; Firmware</span>
+      <span class="chip">RF &amp; Wireless</span>
+      <span class="chip">Power Electronics</span>
+    </div>
+    <div class="hero-work">
+      <a class="work-logo" href="https://www.minimed.com/" target="_blank" rel="noopener noreferrer">
+        <span class="logo-tile logo-minimed"><img src="images/logos/minimed.png" alt=""></span>
+        <span class="logo-text"><strong>MiniMed</strong><small>Incoming · Summer 2027</small></span>
+      </a>
+      <a class="work-logo" href="https://harbingermotors.com/" target="_blank" rel="noopener noreferrer">
+        <span class="logo-tile"><img src="images/logos/harbinger.jpg" alt=""></span>
+        <span class="logo-text"><strong>Harbinger Motors</strong><small>Current · Spring 2027</small></span>
+      </a>
+      <a class="work-logo" href="https://www.blueorigin.com/" target="_blank" rel="noopener noreferrer">
+        <span class="logo-tile"><img src="images/logos/blue-origin.png" alt=""></span>
+        <span class="logo-text"><strong>Blue Origin</strong><small>Sponsored Project</small></span>
+      </a>
     </div>
     <div class="hero-actions">
       <a class="btn btn-primary" href="images/Resume.pdf" target="_blank">View Resume</a>
@@ -39,8 +54,12 @@ image: images/Joaquin.jpeg
 ```{=html}
 <div class="now-grid">
   <div class="now-item">
-    <div class="now-label">Incoming · Jan. 2027</div>
-    <p><a href="https://www.stratarobot.com/careers" target="_blank"><strong>Strata Robotics</strong></a>: electrical &amp; firmware intern on V1 bring-up of an outdoor construction robot.</p>
+    <div class="now-label">Incoming · Summer 2027</div>
+    <p><a href="experience.html#minimed"><strong>MiniMed</strong></a>: firmware engineering intern on embedded firmware for insulin pumps.</p>
+  </div>
+  <div class="now-item">
+    <div class="now-label">Current · Spring 2027</div>
+    <p><a href="experience.html#harbinger"><strong>Harbinger Motors</strong></a>: HV electrical engineering intern on power electronics for commercial electric trucks.</p>
   </div>
   <div class="now-item">
     <div class="now-label">Industry</div>
@@ -49,10 +68,6 @@ image: images/Joaquin.jpeg
   <div class="now-item">
     <div class="now-label">Research</div>
     <p><a href="research.html"><strong>Analog Circuit Lab</strong></a>: low-noise analog front ends and Zephyr firmware for USDA instruments.</p>
-  </div>
-  <div class="now-item">
-    <div class="now-label">Building</div>
-    <p><a href="e155.html#ir-laser-tag"><strong>IR laser tag</strong></a>: iCE40 FPGA encodes 38&nbsp;kHz IR packets and signals hits to an STM32 over SPI.</p>
   </div>
 </div>
 ```
@@ -85,18 +100,26 @@ image: images/Joaquin.jpeg
       <p>Tap-to-open portfolio card with a PCB-trace loop antenna matched to 13.56&nbsp;MHz using a VNA.</p>
     </div>
   </a>
+  <a class="work-card" href="e155.html#ir-laser-tag">
+    <div class="thumb"><img src="https://jgonzs.github.io/Microprocessor-Tag/images/vests-and-blasters-worn.jpg" alt="Two players wearing the laser tag vests and holding orange blasters"></div>
+    <div class="body">
+      <span class="tag">FPGA · Embedded</span>
+      <h3>Cowboy Duel: IR Laser Tag</h3>
+      <p>Two-player quick-draw duel: an iCE40 FPGA sends and decodes 38&nbsp;kHz IR packets, an STM32 runs the game, and ESP8266s sync both units over Wi-Fi.</p>
+    </div>
+  </a>
   <a class="work-card" href="e155.html">
     <div class="thumb"><img src="labs/lab1/images/uPBoard.jpeg" alt="uP Board"></div>
     <div class="body">
-      <span class="tag">E155 · FPGA + MCU</span>
+      <span class="tag">FPGA + MCU</span>
       <h3>Microprocessor Projects</h3>
-      <p>iCE40 FPGA and STM32 labs: 7-segment multiplexing, keypad scanning, digital audio, interrupts, and SPI/IoT, plus an IR laser tag final project in progress.</p>
+      <p>iCE40 FPGA and STM32 labs: 7-segment multiplexing, keypad scanning, digital audio, interrupts, and SPI/IoT.</p>
     </div>
   </a>
   <a class="work-card" href="projects.html#ev-design-team-project">
     <div class="thumb"><img src="images/ev/evcart.jpeg" alt="EV Cart"></div>
     <div class="body">
-      <span class="tag">E49C · Team Lead</span>
+      <span class="tag">EV · Team Lead</span>
       <h3>36V Electric Vehicle</h3>
       <p>Led the team and designed power distribution and protection for an EV that holds a steady 15&nbsp;mph.</p>
     </div>
@@ -112,7 +135,7 @@ image: images/Joaquin.jpeg
   <a class="work-card" href="projects.html#auv-ocean-floor-sonar-mapping">
     <div class="thumb"><img src="images/e80/e80a.jpeg" alt="AUV Robot"></div>
     <div class="body">
-      <span class="tag">E80 · 1st Place</span>
+      <span class="tag">J. R. Phillips Award</span>
       <h3>AUV SONAR Mapping</h3>
       <p>Teensy firmware for GPS navigation, P-control dives, and 7.1&nbsp;kHz burst sampling, with from-scratch analog sensor circuits.</p>
     </div>
@@ -133,7 +156,7 @@ image: images/Joaquin.jpeg
       <p>CAN bus between the ECU, PDM, and lambda sensor, plus ECU firmware and tuning to start the engine.</p>
     </div>
   </a>
-  <a class="work-card" href="personal.html#built-a-multimeter">
+  <a class="work-card" href="personal.html#diy-multimeter">
     <div class="thumb"><img src="images/personal/multimeter/multimeter1.jpeg" alt="Multimeter"></div>
     <div class="body">
       <span class="tag">Personal</span>
@@ -144,7 +167,7 @@ image: images/Joaquin.jpeg
   <a class="work-card" href="projects.html#digital-level">
     <div class="thumb"><img src="images/Digitallevel.png" alt="Digital Level"></div>
     <div class="body">
-      <span class="tag">E85</span>
+      <span class="tag">Embedded C</span>
       <h3>Digital Level</h3>
       <p>Embedded C 2D level using a LIS3DH accelerometer and an 8x8 LED matrix on a RED-V board.</p>
     </div>
@@ -152,15 +175,15 @@ image: images/Joaquin.jpeg
   <a class="work-card" href="projects.html#multicycle-processor">
     <div class="thumb"><img src="images/Multicycleprocessor.png" alt="Multicycle Processor"></div>
     <div class="body">
-      <span class="tag">E85</span>
+      <span class="tag">SystemVerilog</span>
       <h3>Multicycle Processor</h3>
       <p>RISC-V multicycle processor in SystemVerilog, validated in simulation.</p>
     </div>
   </a>
   <a class="work-card" href="projects.html#submersible-robot-with-kp-control">
-    <div class="thumb"><img src="images/E79robot.jpg" alt="E79 ROV"></div>
+    <div class="thumb"><img src="images/E79robot.jpg" alt="Submersible ROV"></div>
     <div class="body">
-      <span class="tag">E79</span>
+      <span class="tag">Robotics</span>
       <h3>Submersible ROV</h3>
       <p>Underwater ROV logging temperature and pressure, with an op-amp PCB analyzed in LabVIEW.</p>
     </div>
@@ -168,15 +191,15 @@ image: images/Joaquin.jpeg
   <a class="work-card" href="projects.html#digital-logic-demonstration-board">
     <div class="thumb"><img src="images/Logicboard.jpeg" alt="Logic Board"></div>
     <div class="body">
-      <span class="tag">E4</span>
+      <span class="tag">Digital Logic</span>
       <h3>Logic Demo Board</h3>
-      <p>74HC-series logic-gate teaching board now used in the Digital Logic course.</p>
+      <p>74HC-series logic-gate teaching board now used to teach digital logic.</p>
     </div>
   </a>
-  <a class="work-card" href="projects.html#e4-machinist-hammer">
+  <a class="work-card" href="projects.html#machinist-hammer">
     <div class="thumb"><img src="images/hammer.jpg" alt="Machinist Hammer"></div>
     <div class="body">
-      <span class="tag">E4</span>
+      <span class="tag">Machining</span>
       <h3>Machinist Hammer</h3>
       <p>Turned, milled, tapped, and heat-treated from oak, 1015 and 4340 steel, and nylon.</p>
     </div>
