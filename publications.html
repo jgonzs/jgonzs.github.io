@@ -98,7 +98,7 @@ ul.task-list li input[type="checkbox"] {
     <ul class="dropdown-menu" aria-labelledby="nav-menu-projects">    
         <li>
     <a class="dropdown-item" href="./projects.html">
- <span class="dropdown-text">Class Projects</span></a>
+ <span class="dropdown-text">Engineering Projects</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./e155.html">
@@ -117,6 +117,14 @@ ul.task-list li input[type="checkbox"] {
   <li class="nav-item">
     <a class="nav-link active" href="./publications.html" aria-current="page"> 
 <span class="menu-text">Publications &amp; Reports</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./resources.html"> 
+<span class="menu-text">Resources</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./blog.html"> 
+<span class="menu-text">Blog</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -257,7 +265,7 @@ ul.task-list li input[type="checkbox"] {
   <p class="pub-description">
     This paper presents a controlled two-year experiment at Harvey Mudd College studying how two evidence-based
     interventions — simplified lab manuals and specifications grading — affected student stress and cognitive load
-    in a required sophomore engineering lab course (E80). Weekly validated surveys showed that stress was
+    in a required sophomore engineering lab course. Weekly validated surveys showed that stress was
     significantly reduced in six of seven labs, and cognitive load dropped significantly in three. Students in
     the treatment cohort also posted meaningfully higher scores on a summative technical memo, suggesting the
     interventions did not harm learning. I contributed as a co-author on the study design, data collection,
@@ -275,7 +283,7 @@ ul.task-list li input[type="checkbox"] {
   <p class="pub-authors">
     <strong>Joaquin Gonzalez-Salgado</strong>, Esteban Gonzalez, Ayla Greenstein, Kathy Guo
   </p>
-  <p class="pub-venue">E80: Experimental Engineering, Harvey Mudd College — Spring 2026</p>
+  <p class="pub-venue">Harvey Mudd College — Spring 2026</p>
   <p class="pub-description">
     This report documents the design, construction, and field deployment of an autonomous underwater vehicle
     (AUV) built to map the seafloor topography of Dana Point Harbor. The vehicle integrated a SONAR depth
@@ -451,7 +459,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/jgonzs\.github\.io\/");
+        var filterRegex = new RegExp("https:\/\/jgonzalezsalgado\.github\.io\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

@@ -1,59 +1,87 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://jgonzs.github.io/research.html</loc>
-    <lastmod>2026-11-09T05:58:51.722Z</lastmod>
+    <loc>https://jgonzalezsalgado.github.io/resources.html</loc>
+    <lastmod>2026-12-27T03:12:13.255Z</lastmod>
   </url>
   <url>
-    <loc>https://jgonzs.github.io/projects.html</loc>
-    <lastmod>2026-11-09T06:06:51.681Z</lastmod>
+    <loc>https://jgonzalezsalgado.github.io/publications.html</loc>
+    <lastmod>2026-12-27T03:24:31.168Z</lastmod>
   </url>
   <url>
-    <loc>https://jgonzs.github.io/pcb.html</loc>
-    <lastmod>2026-11-09T05:58:51.723Z</lastmod>
+    <loc>https://jgonzalezsalgado.github.io/posts/post4.html</loc>
+    <lastmod>2026-12-27T03:24:31.168Z</lastmod>
   </url>
   <url>
-    <loc>https://jgonzs.github.io/labs/lab5/lab5.html</loc>
-    <lastmod>2026-10-06T21:19:10.710Z</lastmod>
+    <loc>https://jgonzalezsalgado.github.io/posts/post2.html</loc>
+    <lastmod>2026-05-15T20:55:03.908Z</lastmod>
   </url>
   <url>
-    <loc>https://jgonzs.github.io/labs/lab3/lab3.html</loc>
-    <lastmod>2026-11-03T22:09:53.056Z</lastmod>
+    <loc>https://jgonzalezsalgado.github.io/personal.html</loc>
+    <lastmod>2026-06-28T16:33:53.920Z</lastmod>
   </url>
   <url>
-    <loc>https://jgonzs.github.io/labs/lab1/lab1.html</loc>
-    <lastmod>2026-09-22T02:28:57.881Z</lastmod>
+    <loc>https://jgonzalezsalgado.github.io/labs/lab7/lab7.html</loc>
+    <lastmod>2026-05-15T20:55:03.852Z</lastmod>
   </url>
   <url>
-    <loc>https://jgonzs.github.io/experience.html</loc>
-    <lastmod>2026-11-09T06:06:51.687Z</lastmod>
+    <loc>https://jgonzalezsalgado.github.io/labs/lab5/lab5.html</loc>
+    <lastmod>2026-12-27T02:30:25.243Z</lastmod>
   </url>
   <url>
-    <loc>https://jgonzs.github.io/e155.html</loc>
-    <lastmod>2026-11-09T06:06:51.686Z</lastmod>
+    <loc>https://jgonzalezsalgado.github.io/labs/lab3/lab3.html</loc>
+    <lastmod>2026-12-27T02:30:25.233Z</lastmod>
   </url>
   <url>
-    <loc>https://jgonzs.github.io/index.html</loc>
-    <lastmod>2026-11-09T05:58:30.805Z</lastmod>
+    <loc>https://jgonzalezsalgado.github.io/labs/lab1/lab1.html</loc>
+    <lastmod>2026-12-27T02:30:25.189Z</lastmod>
   </url>
   <url>
-    <loc>https://jgonzs.github.io/labs/lab2/lab2.html</loc>
-    <lastmod>2026-09-15T05:07:00.769Z</lastmod>
+    <loc>https://jgonzalezsalgado.github.io/experience.html</loc>
+    <lastmod>2026-12-27T03:27:12.986Z</lastmod>
   </url>
   <url>
-    <loc>https://jgonzs.github.io/labs/lab4/lab4.html</loc>
-    <lastmod>2026-09-29T07:21:42.059Z</lastmod>
+    <loc>https://jgonzalezsalgado.github.io/blog.html</loc>
+    <lastmod>2026-05-15T20:55:03.838Z</lastmod>
   </url>
   <url>
-    <loc>https://jgonzs.github.io/labs/lab6/lab6.html</loc>
-    <lastmod>2026-11-07T21:51:24.582Z</lastmod>
+    <loc>https://jgonzalezsalgado.github.io/e155.html</loc>
+    <lastmod>2026-12-27T03:24:31.168Z</lastmod>
   </url>
   <url>
-    <loc>https://jgonzs.github.io/personal.html</loc>
-    <lastmod>2026-11-09T06:06:51.684Z</lastmod>
+    <loc>https://jgonzalezsalgado.github.io/index.html</loc>
+    <lastmod>2026-12-27T03:45:35.148Z</lastmod>
   </url>
   <url>
-    <loc>https://jgonzs.github.io/publications.html</loc>
-    <lastmod>2026-07-02T01:26:59.955Z</lastmod>
+    <loc>https://jgonzalezsalgado.github.io/labs/lab2/lab2.html</loc>
+    <lastmod>2026-12-27T02:30:25.204Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jgonzalezsalgado.github.io/labs/lab4/lab4.html</loc>
+    <lastmod>2026-12-27T02:30:25.237Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jgonzalezsalgado.github.io/labs/lab6/lab6.html</loc>
+    <lastmod>2026-12-27T02:30:25.248Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jgonzalezsalgado.github.io/pcb.html</loc>
+    <lastmod>2026-12-27T02:30:25.250Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jgonzalezsalgado.github.io/posts/post1.html</loc>
+    <lastmod>2026-05-15T20:55:03.908Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jgonzalezsalgado.github.io/posts/post3.html</loc>
+    <lastmod>2026-12-27T02:30:25.264Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jgonzalezsalgado.github.io/projects.html</loc>
+    <lastmod>2026-12-27T03:24:31.168Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jgonzalezsalgado.github.io/research.html</loc>
+    <lastmod>2026-12-27T02:30:25.267Z</lastmod>
   </url>
 </urlset>

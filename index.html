@@ -99,7 +99,7 @@ ul.task-list li input[type="checkbox"] {
     <ul class="dropdown-menu" aria-labelledby="nav-menu-projects">    
         <li>
     <a class="dropdown-item" href="./projects.html">
- <span class="dropdown-text">Class Projects</span></a>
+ <span class="dropdown-text">Engineering Projects</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./e155.html">
@@ -118,6 +118,14 @@ ul.task-list li input[type="checkbox"] {
   <li class="nav-item">
     <a class="nav-link" href="./publications.html"> 
 <span class="menu-text">Publications &amp; Reports</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./resources.html"> 
+<span class="menu-text">Resources</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./blog.html"> 
+<span class="menu-text">Blog</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -159,14 +167,29 @@ ul.task-list li input[type="checkbox"] {
     <span class="eyebrow"><a href="https://www.hmc.edu/" target="_blank">Harvey Mudd College</a> / B.S. Electrical &amp; Computer Engineering / 2028</span>
     <h1 class="hero-name">Joaquin Gonzalez-Salgado</h1>
     <div class="chip-row">
-      <span class="chip">Analog Design</span>
-      <span class="chip">PCB Layout &amp; Bring-Up</span>
-      <span class="chip">RF Circuits</span>
-      <span class="chip">FPGA / MCU</span>
+      <span class="chip">Analog &amp; Mixed-Signal Design</span>
+      <span class="chip">PCB Design &amp; Bring-Up</span>
+      <span class="chip">Embedded Systems &amp; Firmware</span>
+      <span class="chip">RF &amp; Wireless</span>
+      <span class="chip">Power Electronics</span>
+    </div>
+    <div class="hero-work">
+      <a class="work-logo" href="https://www.minimed.com/" target="_blank" rel="noopener noreferrer">
+        <span class="logo-tile logo-minimed"><img src="images/logos/minimed.png" alt=""></span>
+        <span class="logo-text"><strong>MiniMed</strong><small>Incoming · Summer 2027</small></span>
+      </a>
+      <a class="work-logo" href="https://harbingermotors.com/" target="_blank" rel="noopener noreferrer">
+        <span class="logo-tile"><img src="images/logos/harbinger.jpg" alt=""></span>
+        <span class="logo-text"><strong>Harbinger Motors</strong><small>Current · Spring 2027</small></span>
+      </a>
+      <a class="work-logo" href="https://www.blueorigin.com/" target="_blank" rel="noopener noreferrer">
+        <span class="logo-tile"><img src="images/logos/blue-origin.png" alt=""></span>
+        <span class="logo-text"><strong>Blue Origin</strong><small>Sponsored Project</small></span>
+      </a>
     </div>
     <div class="hero-actions">
       <a class="btn btn-primary" href="images/Resume.pdf" target="_blank">View Resume</a>
-      <a class="btn btn-outline" href="#featured-projects">See Projects</a>
+      <a class="btn btn-outline" href="#featured-work">See Projects</a>
       <span class="icon-links">
         <a class="btn btn-outline btn-icon" href="mailto:jgonzalezsalgado@hmc.edu" title="Email" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
         <a class="btn btn-outline btn-icon" href="tel:+19099047494" title="Phone" aria-label="Phone"><i class="bi bi-telephone-fill"></i></a>
@@ -183,8 +206,12 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="current-work">Current Work</h2>
 <div class="now-grid">
   <div class="now-item">
-    <div class="now-label">Incoming · Spring 2027</div>
-    <p><a href="experience.html#harbinger"><strong>Harbinger Motors</strong></a>: HV electrical intern sizing and validating inverters, chargers, and DC-DC converters for electric trucks.</p>
+    <div class="now-label">Incoming · Summer 2027</div>
+    <p><a href="experience.html#minimed"><strong>MiniMed</strong></a>: firmware engineering intern on embedded firmware for insulin pumps.</p>
+  </div>
+  <div class="now-item">
+    <div class="now-label">Current · Spring 2027</div>
+    <p><a href="experience.html#harbinger"><strong>Harbinger Motors</strong></a>: HV electrical engineering intern on power electronics for commercial electric trucks.</p>
   </div>
   <div class="now-item">
     <div class="now-label">Industry</div>
@@ -194,38 +221,25 @@ ul.task-list li input[type="checkbox"] {
     <div class="now-label">Research</div>
     <p><a href="research.html"><strong>Analog Circuit Lab</strong></a>: low-noise analog front ends and Zephyr firmware for USDA instruments.</p>
   </div>
-  <div class="now-item">
-    <div class="now-label">Building</div>
-    <p><a href="e155.html#ir-laser-tag"><strong>IR laser tag</strong></a>: iCE40 FPGA encodes 38&nbsp;kHz IR packets and signals hits to an STM32 over SPI.</p>
-  </div>
 </div>
 </section>
-<section id="featured-projects" class="level2">
-<h2 class="anchored" data-anchor-id="featured-projects">Featured Projects</h2>
-<p class="section-lede">My strongest work, each taken from problem to tested hardware. Click a card for my role, design decisions, and results.</p>
+<section id="featured-work" class="level2">
+<h2 class="anchored" data-anchor-id="featured-work">Featured Work</h2>
 <div class="card-grid">
+  <a class="work-card" href="experience.html#blue-origin">
+    <div class="thumb"><img src="images/blueorigin/umbilical_sls_nasa.jpg" alt="Launch-tower umbilical arms connected to a launch vehicle"></div>
+    <div class="body">
+      <span class="tag">Industry · Blue Origin</span>
+      <h3 class="anchored">Umbilical Panel Validation</h3>
+      <p>Redundant radar, LiDAR, IMU, and vision sensors with Kalman filtering to align umbilical panels in 6 DOF to about 0.1&nbsp;mm.</p>
+    </div>
+  </a>
   <a class="work-card" href="research.html">
     <div class="thumb"><img src="images/pcb/im_boards.jpg" alt="IM2, IM1, and the nRF5340 DK"></div>
     <div class="body">
       <span class="tag">Research · Analog Circuit Lab</span>
       <h3 class="anchored">USDA Electropenetrograph</h3>
       <p>Analog front ends with up to 7,000x gain, single-supply battery management, and nRF5340 Bluetooth firmware on Zephyr.</p>
-    </div>
-  </a>
-  <a class="work-card" href="projects.html#ev-design-team-project">
-    <div class="thumb"><img src="images/ev/evcart.jpeg" alt="EV Cart"></div>
-    <div class="body">
-      <span class="tag">E49C · Team Lead</span>
-      <h3 class="anchored">36V Electric Vehicle</h3>
-      <p>Led the team and designed power distribution and protection for an EV that holds a steady 15&nbsp;mph.</p>
-    </div>
-  </a>
-  <a class="work-card" href="projects.html#auv-ocean-floor-sonar-mapping">
-    <div class="thumb"><img src="images/e80/e80a.jpeg" alt="AUV Robot"></div>
-    <div class="body">
-      <span class="tag">E80 · 1st Place</span>
-      <h3 class="anchored">AUV SONAR Mapping</h3>
-      <p>Teensy firmware for GPS navigation, P-control dives, and 7.1&nbsp;kHz burst sampling, with from-scratch analog sensor circuits.</p>
     </div>
   </a>
   <a class="work-card" href="pcb.html#nfc-business-card">
@@ -236,33 +250,28 @@ ul.task-list li input[type="checkbox"] {
       <p>Tap-to-open portfolio card with a PCB-trace loop antenna matched to 13.56&nbsp;MHz using a VNA.</p>
     </div>
   </a>
-  <a class="work-card" href="experience.html#blue-origin">
-    <div class="thumb"><img src="images/blueorigin/umbilical_sls_nasa.jpg" alt="Launch-tower umbilical arms connected to a launch vehicle"></div>
+  <a class="work-card" href="e155.html#ir-laser-tag">
+    <div class="thumb"><img src="https://jgonzs.github.io/Microprocessor-Tag/images/vests-and-blasters-worn.jpg" alt="Two players wearing the laser tag vests and holding orange blasters"></div>
     <div class="body">
-      <span class="tag">Industry · Blue Origin</span>
-      <h3 class="anchored">Umbilical Panel Validation</h3>
-      <p>Redundant radar, LiDAR, IMU, and vision sensors with Kalman filtering to align umbilical panels in 6 DOF to about 0.1&nbsp;mm.</p>
+      <span class="tag">FPGA · Embedded</span>
+      <h3 class="anchored">Cowboy Duel: IR Laser Tag</h3>
+      <p>Two-player quick-draw duel: an iCE40 FPGA sends and decodes 38&nbsp;kHz IR packets, an STM32 runs the game, and ESP8266s sync both units over Wi-Fi.</p>
     </div>
   </a>
-  <a class="work-card" href="experience.html#fsae">
-    <div class="thumb thumb-contain"><img src="images/teams/fsae_lv_block.png" alt="FSAE Low-Voltage Block Diagram"></div>
-    <div class="body">
-      <span class="tag">Formula SAE</span>
-      <h3 class="anchored">CAN Bus &amp; Low-Voltage System</h3>
-      <p>CAN bus between the ECU, PDM, and lambda sensor, plus ECU firmware and tuning to start the engine.</p>
-    </div>
-  </a>
-</div>
-</section>
-<section id="more-projects" class="level2">
-<h2 class="anchored" data-anchor-id="more-projects">More Projects</h2>
-<div class="card-grid card-grid-compact">
   <a class="work-card" href="e155.html">
     <div class="thumb"><img src="labs/lab1/images/uPBoard.jpeg" alt="uP Board"></div>
     <div class="body">
-      <span class="tag">E155 · FPGA + MCU</span>
+      <span class="tag">FPGA + MCU</span>
       <h3 class="anchored">Microprocessor Projects</h3>
-      <p>iCE40 FPGA and STM32 labs: 7-segment multiplexing, keypad scanning, digital audio, interrupts, and SPI/IoT, plus an IR laser tag final project in progress.</p>
+      <p>iCE40 FPGA and STM32 labs: 7-segment multiplexing, keypad scanning, digital audio, interrupts, and SPI/IoT.</p>
+    </div>
+  </a>
+  <a class="work-card" href="projects.html#ev-design-team-project">
+    <div class="thumb"><img src="images/ev/evcart.jpeg" alt="EV Cart"></div>
+    <div class="body">
+      <span class="tag">EV · Team Lead</span>
+      <h3 class="anchored">36V Electric Vehicle</h3>
+      <p>Led the team and designed power distribution and protection for an EV that holds a steady 15&nbsp;mph.</p>
     </div>
   </a>
   <a class="work-card" href="pcb.html">
@@ -273,6 +282,14 @@ ul.task-list li input[type="checkbox"] {
       <p>Mixed-signal electropenetrograph, LiPo charger and monitor, Analog Circuit Lab integrated-micro boards, and more.</p>
     </div>
   </a>
+  <a class="work-card" href="projects.html#auv-ocean-floor-sonar-mapping">
+    <div class="thumb"><img src="images/e80/e80a.jpeg" alt="AUV Robot"></div>
+    <div class="body">
+      <span class="tag">J. R. Phillips Award</span>
+      <h3 class="anchored">AUV SONAR Mapping</h3>
+      <p>Teensy firmware for GPS navigation, P-control dives, and 7.1&nbsp;kHz burst sampling, with from-scratch analog sensor circuits.</p>
+    </div>
+  </a>
   <a class="work-card" href="pcb.html#muddsub-boards">
     <div class="thumb"><img src="images/pcb/muddsub_power.jpg" alt="MuddSub Power Board"></div>
     <div class="body">
@@ -281,7 +298,15 @@ ul.task-list li input[type="checkbox"] {
       <p>Rev. 1 KiCad power and Teensy 4.1 signal boards for an 8-thruster AUV, now entering fabrication.</p>
     </div>
   </a>
-  <a class="work-card" href="personal.html#built-a-multimeter">
+  <a class="work-card" href="experience.html#fsae">
+    <div class="thumb thumb-contain"><img src="images/teams/fsae_lv_block.png" alt="FSAE Low-Voltage Block Diagram"></div>
+    <div class="body">
+      <span class="tag">Formula SAE</span>
+      <h3 class="anchored">CAN Bus &amp; Low-Voltage System</h3>
+      <p>CAN bus between the ECU, PDM, and lambda sensor, plus ECU firmware and tuning to start the engine.</p>
+    </div>
+  </a>
+  <a class="work-card" href="personal.html#diy-multimeter">
     <div class="thumb"><img src="images/personal/multimeter/multimeter1.jpeg" alt="Multimeter"></div>
     <div class="body">
       <span class="tag">Personal</span>
@@ -292,7 +317,7 @@ ul.task-list li input[type="checkbox"] {
   <a class="work-card" href="projects.html#digital-level">
     <div class="thumb"><img src="images/Digitallevel.png" alt="Digital Level"></div>
     <div class="body">
-      <span class="tag">E85</span>
+      <span class="tag">Embedded C</span>
       <h3 class="anchored">Digital Level</h3>
       <p>Embedded C 2D level using a LIS3DH accelerometer and an 8x8 LED matrix on a RED-V board.</p>
     </div>
@@ -300,15 +325,15 @@ ul.task-list li input[type="checkbox"] {
   <a class="work-card" href="projects.html#multicycle-processor">
     <div class="thumb"><img src="images/Multicycleprocessor.png" alt="Multicycle Processor"></div>
     <div class="body">
-      <span class="tag">E85</span>
+      <span class="tag">SystemVerilog</span>
       <h3 class="anchored">Multicycle Processor</h3>
       <p>RISC-V multicycle processor in SystemVerilog, validated in simulation.</p>
     </div>
   </a>
   <a class="work-card" href="projects.html#submersible-robot-with-kp-control">
-    <div class="thumb"><img src="images/E79robot.jpg" alt="E79 ROV"></div>
+    <div class="thumb"><img src="images/E79robot.jpg" alt="Submersible ROV"></div>
     <div class="body">
-      <span class="tag">E79</span>
+      <span class="tag">Robotics</span>
       <h3 class="anchored">Submersible ROV</h3>
       <p>Underwater ROV logging temperature and pressure, with an op-amp PCB analyzed in LabVIEW.</p>
     </div>
@@ -316,15 +341,15 @@ ul.task-list li input[type="checkbox"] {
   <a class="work-card" href="projects.html#digital-logic-demonstration-board">
     <div class="thumb"><img src="images/Logicboard.jpeg" alt="Logic Board"></div>
     <div class="body">
-      <span class="tag">E4</span>
+      <span class="tag">Digital Logic</span>
       <h3 class="anchored">Logic Demo Board</h3>
-      <p>74HC-series logic-gate teaching board now used in the Digital Logic course.</p>
+      <p>74HC-series logic-gate teaching board now used to teach digital logic.</p>
     </div>
   </a>
-  <a class="work-card" href="projects.html#e4-machinist-hammer">
+  <a class="work-card" href="projects.html#machinist-hammer">
     <div class="thumb"><img src="images/hammer.jpg" alt="Machinist Hammer"></div>
     <div class="body">
-      <span class="tag">E4</span>
+      <span class="tag">Machining</span>
       <h3 class="anchored">Machinist Hammer</h3>
       <p>Turned, milled, tapped, and heat-treated from oak, 1015 and 4340 steel, and nylon.</p>
     </div>
@@ -480,7 +505,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/jgonzs\.github\.io\/");
+        var filterRegex = new RegExp("https:\/\/jgonzalezsalgado\.github\.io\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
